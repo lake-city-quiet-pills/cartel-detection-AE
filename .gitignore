@@ -1,0 +1,12 @@
+# Data
+*.csv
+*.xlsx
+data/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+.env
